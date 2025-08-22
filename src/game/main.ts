@@ -12,11 +12,10 @@ const config: Phaser.Types.Core.GameConfig = {
     width: 600,
     height: 600,
     parent: 'game-container',
-    backgroundColor: '#ffffff',
+    backgroundColor: '#000000',
     physics: {
         default: 'matter',
         arcade: {
-            gravity: { x: 0, y: 981 },
             debug: true
         }
     },
